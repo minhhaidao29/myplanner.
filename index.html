@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>myplanner | your week, sorted</title>
 <meta name="description" content="A minimal weekly planner. Break your work into tasks, lay them across the week, and check things off.">
 <meta name="theme-color" content="#f2efe6">
@@ -103,18 +103,44 @@ header{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:28px
 .pj .tr{position:relative;margin:0 8px;padding:9px 14px 9px 34px;border-radius:8px}.pj .tr.add{padding-bottom:14px}.pj .tr:not(.add):hover,.pj .tr:not(.add):focus-within{background:color-mix(in srgb,var(--ink) 4%,transparent)}
 .tgp{position:absolute;left:8px;top:50%;transform:translateY(-50%);opacity:0;cursor:grab;color:var(--mu);font-size:12px;user-select:none}.tr:hover .tgp{opacity:1}
 .dtb{border:1px solid transparent;background:none;border-radius:6px;padding:3px 5px;color:var(--mu);opacity:0;display:flex}.tr:hover .dtb,.dtb:focus-visible{opacity:1;border-color:var(--ac);color:var(--ac);background:color-mix(in srgb,var(--ac) 10%,transparent)}
-.dy.no:hover::after{content:' →'}.tn[contenteditable]{outline:none;cursor:text}.tn:focus{box-shadow:0 1px 0 var(--ac)}
+.dy.no::after{content:' →';opacity:0}.dy.no:hover::after{opacity:1}@media(hover:none){.dy.no::after{display:none}}.tn[contenteditable]{outline:none;cursor:text}.tn:focus{box-shadow:0 1px 0 var(--ac)}
 @media(hover:none){.tgp,.dtb{opacity:.6}}
 #yt{position:fixed;right:16px;bottom:16px;z-index:8;width:min(340px,calc(100vw - 32px));background:var(--cd);border:1px solid var(--ln);border-radius:12px;box-shadow:0 8px 28px rgba(60,50,30,.2);padding:10px 12px 12px}
 .ytb{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.ytv{height:200px;border-radius:8px;overflow:hidden;background:#1d1b17;display:grid;place-items:center;color:#8d8677;font:11px var(--m);text-align:center;padding:0 16px}.ytv iframe{width:100%;height:200px;display:block}
 .ytf{display:flex;gap:8px;margin-top:10px}.ytf input{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);font:inherit;font-size:14px}.ytf .pr{padding:8px 14px}
 .ytm{min-height:18px;margin-top:8px;font:11px var(--m);color:var(--mu);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.b.ic.on{color:var(--ac)}
+.yg{display:flex;gap:2px}.yb{border:0;background:none;color:var(--mu);font-size:16px;line-height:1;padding:3px 7px;border-radius:6px}.yb:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}.yb.on{color:var(--ac);background:color-mix(in srgb,var(--ac) 12%,transparent)}
+#yt.min{width:min(380px,calc(100vw - 32px));padding:6px 8px}#yt.min .ytf,#yt.min .ytm{display:none}#yt.min .ytb{margin:0}
+#yt.min .ytv{position:absolute;left:-9999px;top:0;width:200px;height:200px}
+.ytb{gap:6px;cursor:grab;touch-action:none}.ytt{flex:1;min-width:0;font:12px var(--m);color:var(--mu);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ytgrip{color:var(--mu);opacity:0}#yt:hover .ytgrip{opacity:1}.yb.mo{display:none}#yt.min .yb.mo{display:block}.yb[hidden]{display:none!important}
+body.mpm{padding-bottom:72px}.nv{display:contents}
+.wrap.fm{max-width:680px}.fv{padding-top:6vh}.fv .g{margin:6px 0 14px}.fv .bar0{margin-bottom:22px}.fv .si{padding:14px 16px;margin-bottom:10px;border-radius:10px}.fv .stn{font-size:20px}.fv .ck{width:22px;height:22px}
+.cols>section{min-width:0}
+@media(max-width:700px){
+ header{gap:10px 8px;padding-top:max(16px,env(safe-area-inset-top))}header>.sp{display:none}.logo{order:1;margin-right:auto}
+ .hr{display:contents}.hr>*{order:2}.hr>.nv{order:4;width:100%;display:flex;gap:8px}.nv .b{flex:1;text-align:center;padding:10px 6px}
+ .pf{order:3;width:100%}.pf>.lbl{display:none}.wk{flex:1;justify-content:space-between}.pop{left:auto;right:0;transform:none}
+ .pg{flex-wrap:wrap;gap:8px 12px}.pg .bar0{flex:1 1 100%}.pg .m{margin-right:auto}
+ .rp{padding:20px 18px}.g{font-size:24px}.ph{padding:14px 14px 12px 16px}
+ .pj .tr{padding:10px 8px;margin:0 6px;gap:10px}.tn{min-width:0;overflow-wrap:anywhere}.dy,.chip{flex:none;white-space:nowrap}
+ .ck{width:24px;height:24px}.x{font-size:22px;padding:0 6px}.dtb{padding:5px 7px}.tgp,.pgr{display:none}
+ .dsb{height:46px;font-size:10px;letter-spacing:.02em}.si{padding:10px}.mvb{padding:2px 8px}
+ .ov{padding:12px}.dl.tk{width:100%;max-height:calc(100dvh - 24px)}.dsc{padding:20px 18px 6px}.tk .da{padding:12px 18px calc(14px + env(safe-area-inset-bottom))}
+ .di,.ytf input{font-size:16px}.sbr{grid-template-columns:40px 1fr}.dr{grid-template-columns:1fr 1fr}
+ #yt{left:8px;right:8px;width:auto;bottom:max(8px,env(safe-area-inset-bottom))}#yt.min{width:auto}.ytgrip,#ytr{display:none}
+ body.mpm{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+ .hm{justify-content:flex-start}.sg{grid-template-columns:1fr 1fr}.fv{padding-top:2vh}
+ .cols>section:nth-child(2){order:-1}
+}
+.rl{position:sticky;left:0;background:var(--cd);z-index:1;padding-right:4px}
+@media(hover:none){.wb .mvb{display:none}.fc .si .sbd{padding-right:26px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<div id="yt" hidden><div class="ytb"><span class="lbl">Music</span><button class="x" id="ytx" aria-label="Stop and close music" style="opacity:1">×</button></div>
+<div id="yt" hidden><div class="ytb dg"><span class="ytgrip" aria-hidden="true" title="Drag to move">⠿</span><span class="ytt" id="ytt">Music</span><span class="yg"><button class="yb mo" id="ytpv" aria-label="Previous" title="Previous" hidden>«</button><button class="yb mo" id="ytpp" aria-label="Play or pause" title="Play / pause">▶</button><button class="yb mo" id="ytnx" aria-label="Next" title="Next" hidden>»</button><button class="yb" id="ytl" aria-pressed="false" aria-label="Repeat this video" title="Repeat this video">↻</button><button class="yb" id="ytn" aria-label="Minimize" title="Minimize">−</button><button class="yb" id="ytr" aria-label="Reset position" title="Reset position" hidden>⟲</button><button class="yb" id="ytx" aria-label="Stop and close music" title="Close">×</button></span></div>
 <div class="ytv"><span>Paste a YouTube or YouTube Music link</span></div>
 <div class="ytf"><input id="yti" placeholder="youtube.com/watch?v=… or a playlist" aria-label="YouTube link" autocomplete="off"><button class="pr" id="ytg">Play</button></div><div class="ytm" id="ytm" aria-live="polite"></div></div>
 <script>
@@ -132,7 +158,7 @@ const sortedSubs=t=>t.subs.map((x,i)=>[x,i]).sort((a,b)=>a[0].d-b[0].d||a[1]-b[1
 const tot=ts=>ts.reduce((a,t)=>t.subs.length?[a[0]+t.subs.filter(x=>x.done).length,a[1]+t.subs.length]:[a[0]+(t.done?1:0),a[1]+1],[0,0]);
 const gc=pc=>`color-mix(in srgb,var(--gr) ${pc}%,var(--am))`;
 const mvPop=(t,x)=>`<div class="mvp"><span class="lbl">Move to</span><div class="mvr">${DN.map((d,i)=>`<button class="mvd" data-a="mvto" data-t="${t.id}" data-s="${x.id}" data-d="${i}"${i==x.d?' disabled':''}>${d}</button>`).join('')}</div><label class="mvm"><input type="checkbox" data-a="mvmiss"${mvMiss?' checked':''}> Count ${DN[x.d]} as missed</label><button class="lk" data-a="mvx">Cancel</button></div>`;
-let cur=iso(mon(new Date())),pick=null,addP=false,popO=false,foc=null,fcs=null,mvS=null,mvMiss=false,dragP=null,dragT=null,mOn=false;
+let cur=iso(mon(new Date())),pick=null,addP=false,popO=false,foc=null,fcs=matchMedia('(max-width:700px)').matches?(new Date().getDay()+6)%7:null,mvS=null,mvMiss=false,dragP=null,dragT=null,mOn=false,fm=false;
 const store=()=>{try{localStorage.setItem(SK,JSON.stringify(D))}catch{}};
 const save=()=>{D.at=Date.now();store();push();render()};
 let PC=localStorage.getItem('myplanner.pc')||'',sy=PC?'sync':'off',tm;
@@ -153,7 +179,7 @@ const F=id=>{for(const p of W().projects){const t=p.tasks.find(x=>x.id==id);if(t
 const hdr=v=>{const nr=v=='stats'||v=='archive',rel=Math.round((dt(cur)-mon(new Date()))/6048e5),
  rl=rel==0?'This week':rel==1?'Next week':rel==-1?'Last week':rel>0?`In ${rel} weeks`:`${-rel} weeks ago`;
  const pop=popO?`<div class="pop"><span class="lbl">Appearance</span><div class="seg">${['light','auto','dark'].map(x=>`<button class="${D.theme==x?'on':''}" data-a="theme" data-v="${x}">${x}</button>`).join('')}</div></div>`:'';
- return `<header><a class="logo" href="#">myplanner<i>.</i></a><span class="sp"></span>${nr?`<span class="tt">${v=='stats'?'Stats':'Archive'}</span>`:`<div class="pf"><span class="lbl">Planning for</span><div class="wk"><button data-a="prev" aria-label="Previous week">‹</button><div data-a="now">${fmtR(cur)}<small>${rl}</small></div><button data-a="next" aria-label="Next week">›</button></div></div>`}<span class="sp"></span><div class="hr"><button class="b ic${mOn?' on':''}" data-a="music" aria-label="Music" title="Music">♪</button><span class="gw"><button class="b ic" data-a="gear" aria-label="Appearance">⚙</button>${pop}</span><button class="lbl sy ${sy}" data-a="sync">${SYT[sy]}</button>${nr?'<a class="b" href="#">‹ Back to plan</a>':'<a class="b" href="#stats">Stats</a><a class="b" href="#archive">Archive</a>'}</div></header>`};
+ return `<header><a class="logo" href="#">myplanner<i>.</i></a><span class="sp"></span>${nr?`<span class="tt">${v=='stats'?'Stats':'Archive'}</span>`:`<div class="pf"><span class="lbl">Planning for</span><div class="wk"><button data-a="prev" aria-label="Previous week">‹</button><div data-a="now">${fmtR(cur)}<small>${rl}</small></div><button data-a="next" aria-label="Next week">›</button></div></div>`}<span class="sp"></span><div class="hr"><button class="b ic${mOn?' on':''}" data-a="music" aria-label="Music" title="Music">♪</button><span class="gw"><button class="b ic" data-a="gear" aria-label="Appearance">⚙</button>${pop}</span><button class="lbl sy ${sy}" data-a="sync">${SYT[sy]}</button>${nr?'<span class="nv"><a class="b" href="#">‹ Back to plan</a></span>':'<span class="nv"><button class="b" data-a="focus">Focus</button><a class="b" href="#stats">Stats</a><a class="b" href="#archive">Archive</a></span>'}</div></header>`};
 
 const task=(p,t)=>{const d=isDone(t),n=t.subs.length;
  return `<div class="tr" data-tid="${t.id}"><span class="tgp" draggable="true" data-tid="${t.id}" title="Drag to reorder" aria-hidden="true">⠿</span><button class="ck${d?' on':''}" data-a="tog" data-t="${t.id}" aria-label="Toggle done">${d?'✓':''}</button><span class="tn${d?' dim':''}" contenteditable="true" spellcheck="false" data-t="${t.id}">${esc(t.name)}</span>${t.dl?`<span class="chip">${fd(dt(t.dl),{month:'short',day:'numeric'})}</span>`:''}${n?`<span class="chip gc2">${t.subs.filter(x=>x.done).length}/${n}</span>`:''}<button class="dy${n?'':' no'}" data-a="edit" data-t="${t.id}">${n?dys(t).map(i=>DN[i]).join(' '):'Assign days'}</button><button class="dtb" data-a="edit" data-t="${t.id}" aria-label="Task details" title="Details"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2.5h6.5L13 6v7.5H3z"/><path d="M9.5 2.5V6H13"/></svg></button><button class="x" data-a="delT" data-t="${t.id}" aria-label="Delete task">×</button></div>`};
@@ -246,7 +272,8 @@ function render(){
  D.theme=D.theme||'auto';
  document.documentElement.toggleAttribute('data-dark',D.theme=='dark'||(D.theme=='auto'&&matchMedia('(prefers-color-scheme: dark)').matches));
  const v=location.hash.slice(1),nr=v=='stats'||v=='archive';
- $('#app').innerHTML=`<div class="wrap${nr?' nr':''}">${hdr(v)}${v=='stats'?stats():v=='archive'?archive():plan()}</div>`;
+ $('#app').innerHTML=`<div class="wrap${fm?' fm':nr?' nr':''}">${fm?focusV():hdr(v)+(v=='stats'?stats():v=='archive'?archive():plan())}</div>`;
+ const hm=$('.hm');if(hm)hm.scrollLeft=hm.scrollWidth;
  if(foc){$(foc)?.focus();foc=null}
 }
 document.addEventListener('click',async e=>{
@@ -264,6 +291,7 @@ document.addEventListener('click',async e=>{
  else if(a=='foc')fcs=+s.d;
  else if(a=='all')fcs=null;
  else if(a=='music'){mOn?ytClose():ytOpen()}
+ else if(a=='focus'){fm=!fm;if(fm){cur=iso(mon(new Date()));fcs=null}}
  else if(a=='mv'){mvS=mvS==s.s?null:s.s;mvMiss=false}
  else if(a=='mvmiss')mvMiss=!mvMiss;
  else if(a=='mvx')mvS=null;
@@ -290,7 +318,7 @@ document.addEventListener('click',async e=>{
   if(v.trim()&&!/^\d{6}$/.test(v.trim())){dlg({title:'Code must be 6 digits',text:'Use numbers only, for example 482913.',cancel:'',ok:'OK'});return}
   PC=v.trim();PC?localStorage.setItem('myplanner.pc',PC):localStorage.removeItem('myplanner.pc');sy=PC?'sync':'off';render();pull();return}
  else return;
- ['gear','prev','next','now','addP','pick','done','cyc','theme','mode','foc','all','mv','mvmiss','mvx','music'].includes(a)?(store(),render()):save()});
+ ['gear','prev','next','now','addP','pick','done','cyc','theme','mode','foc','all','mv','mvmiss','mvx','music','focus'].includes(a)?(store(),render()):save()});
 document.addEventListener('keydown',e=>{
  const el=e.target,k=el.dataset&&el.dataset.in;if(!k)return;
  if(e.key=='Escape'&&k=='proj'){addP=false;render()}
@@ -313,13 +341,13 @@ document.addEventListener('paste',e=>{const el=e.target.closest&&e.target.closes
 document.addEventListener('focusout',e=>{const el=e.target;if(!(el.classList&&el.classList.contains('tn')&&el.dataset.t))return;const {t}=F(el.dataset.t);if(!t)return;
  const v=el.textContent.trim();if(!v){el.textContent=t.name;return}
  if(v!==t.name){t.name=v;D.at=Date.now();store();push();document.querySelectorAll(`[data-tn="${t.id}"]`).forEach(n=>n.textContent=v)}el.textContent=v});
-const YT0='<span>Paste a YouTube or YouTube Music link</span>';let ytP=null;
+const YT0='<span>Paste a YouTube or YouTube Music link</span>';let ytP=null,ytList=false,ytPl=false;
 function ytParse(u){try{const x=new URL(String(u).trim()),h=x.hostname.replace(/^(www|m)\./,''),l=x.searchParams.get('list');let v=null;
  if(h=='youtu.be')v=x.pathname.slice(1);
  else if(h=='youtube.com'||h=='music.youtube.com'){v=x.searchParams.get('v');const q=x.pathname.split('/');if(q[1]=='embed'||q[1]=='shorts'||q[1]=='live')v=q[2]}
  else return null;
  return v||l?{v:v||null,l}:null}catch{return null}}
-const ytMsg=t=>{$('#ytm').textContent=t};
+const ytMsg=t=>{$('#ytm').textContent=t;if(t)$('#ytt').textContent=t};
 function ytLoad(){return new Promise(r=>{if(window.YT&&YT.Player)return r(true);const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>r(false);window.onYouTubeIframeAPIReady=()=>r(true);document.head.append(sc)})}
 async function ytPlay(raw){
  const m=ytParse(raw);if(!m)return ytMsg('That doesn’t look like a YouTube link.');
@@ -329,10 +357,38 @@ async function ytPlay(raw){
  if(!ytP){$('.ytv').innerHTML='<div id="ytp"></div>';
   await new Promise(res=>{ytP=new YT.Player('ytp',{width:'100%',height:'200',playerVars:{playsinline:1,rel:0},events:{onReady:res,
    onError:()=>ytMsg('YouTube won’t play this one here. Try another link.'),
-   onStateChange:e=>{if(e.data==1)ytMsg(ytP.getVideoData().title||'')}}})})}
- list?ytP.loadPlaylist({list,listType:'playlist'}):ytP.loadVideoById(m.v)}
-function ytOpen(){$('#yt').hidden=false;mOn=true;try{$('#yti').value=localStorage.getItem('myplanner.music')||''}catch{}$('#yti').focus()}
-function ytClose(){if(ytP){try{ytP.destroy()}catch{}ytP=null}$('.ytv').innerHTML=YT0;ytMsg('');$('#yt').hidden=true;mOn=false;render()}
+   onStateChange:e=>{ytPl=e.data==1;ytIcon();if(e.data==1){$('#ytt').textContent=ytP.getVideoData().title||'Music';$('#ytm').textContent=''}if(e.data==0&&ytLoop){ytList?ytP.playVideoAt(ytP.getPlaylistIndex()):(ytP.seekTo(0),ytP.playVideo())}}}})})}
+ ytList=!!list;ytUi();list?ytP.loadPlaylist({list,listType:'playlist'}):ytP.loadVideoById(m.v)}
+function ytOpen(){$('#yt').hidden=false;mOn=true;if(!ytP&&ytMin)ytMin=false;ytUi();try{$('#yti').value=localStorage.getItem('myplanner.music')||''}catch{}if(!ytMin)$('#yti').focus()}
+function ytClose(){if(ytP){try{ytP.destroy()}catch{}ytP=null}$('.ytv').innerHTML=YT0;ytMsg('');ytPl=false;ytIcon();$('#ytt').textContent='Music';$('#yt').hidden=true;mOn=false;ytBody();ytPlace();render()}
+let ytLoop=localStorage.getItem('myplanner.loop')=='1',ytMin=localStorage.getItem('myplanner.ytmin')=='1';
+const ytBody=()=>document.body.classList.toggle('mpm',!$('#yt').hidden&&ytMin),mob=()=>matchMedia('(max-width:700px)').matches;
+let ytPos=null;try{ytPos=JSON.parse(localStorage.getItem('myplanner.ytpos'))}catch{}
+function ytIcon(){$('#ytpp').textContent=ytPl?'❚❚':'▶'}
+function ytPlace(){const d=$('#yt');
+ if(mob()||!ytPos||d.hidden){d.style.left=d.style.top=d.style.right=d.style.bottom=''}
+ else{const r=d.getBoundingClientRect(),x=Math.round(Math.min(Math.max(0,ytPos.x),Math.max(0,innerWidth-r.width))),y=Math.round(Math.min(Math.max(0,ytPos.y),Math.max(0,innerHeight-r.height)));ytPos={x,y};d.style.left=x+'px';d.style.top=y+'px';d.style.right=d.style.bottom='auto'}
+ $('#ytr').hidden=!ytPos||mob()}
+const ytUi=()=>{const d=$('#yt'),n=$('#ytn');d.classList.toggle('min',ytMin);n.textContent=ytMin?'+':'−';n.title=ytMin?'Expand':'Minimize';n.setAttribute('aria-label',n.title);
+ $('#ytl').classList.toggle('on',ytLoop);$('#ytl').setAttribute('aria-pressed',ytLoop);$('#ytpv').hidden=$('#ytnx').hidden=!ytList;ytIcon();ytBody();ytPlace()};
+$('#ytn').onclick=()=>{ytMin=!ytMin;try{localStorage.setItem('myplanner.ytmin',ytMin?'1':'')}catch{}ytUi()};
+$('#ytl').onclick=()=>{ytLoop=!ytLoop;try{localStorage.setItem('myplanner.loop',ytLoop?'1':'')}catch{}ytUi()};
+$('#ytpp').onclick=()=>{if(ytP)ytP.getPlayerState()==1?ytP.pauseVideo():ytP.playVideo()};
+$('#ytpv').onclick=()=>ytP&&ytP.previousVideo();$('#ytnx').onclick=()=>ytP&&ytP.nextVideo();
+$('#ytr').onclick=()=>{ytPos=null;try{localStorage.removeItem('myplanner.ytpos')}catch{}ytPlace()};
+addEventListener('resize',ytPlace);
+$('#yt').addEventListener('pointerdown',e=>{const h=e.target.closest('.dg');if(!h||e.target.closest('button,input')||mob()||e.button>0)return;
+ const r=$('#yt').getBoundingClientRect(),ox=e.clientX-r.left,oy=e.clientY-r.top;h.setPointerCapture(e.pointerId);e.preventDefault();
+ const mv=ev=>{ytPos={x:ev.clientX-ox,y:ev.clientY-oy};ytPlace()},up=()=>{h.removeEventListener('pointermove',mv);h.removeEventListener('pointerup',up);h.removeEventListener('pointercancel',up);try{localStorage.setItem('myplanner.ytpos',JSON.stringify(ytPos))}catch{}};
+ h.addEventListener('pointermove',mv);h.addEventListener('pointerup',up);h.addEventListener('pointercancel',up)});
+ytUi();
+function focusV(){
+ const w=W(),i=(new Date().getDay()+6)%7,it=w.projects.flatMap(p=>p.tasks.flatMap(t=>sortedSubs(t).filter(x=>x.d==i).map(x=>({p,t,x})))),
+ dn=it.filter(y=>y.x.done).length,pc=it.length?Math.round(dn*100/it.length):0;
+ return `<header><a class="logo" href="#">myplanner<i>.</i></a><span class="sp"></span><div class="hr"><button class="b ic${mOn?' on':''}" data-a="music" aria-label="Music" title="Music">♪</button><button class="b" data-a="focus">Exit focus</button></div></header>
+ <div class="fv"><span class="lbl">Today · ${fd(new Date(),{weekday:'long',month:'short',day:'numeric'})}</span><h2 class="g">${!it.length?'Nothing planned for today.':dn==it.length?'All done for today.':`${dn} of ${it.length} done`}</h2><div class="bar0"><i style="width:${pc}%;background:${gc(pc)}"></i></div>
+ ${it.map(({p,t,x})=>`<div class="si${x.done?' done':''}"><button class="ck${x.done?' on':''}" data-a="slot" data-t="${t.id}" data-s="${x.id}" aria-label="Toggle done">${x.done?'✓':''}</button><div class="sbd"><span class="pl">${esc(p.name)}</span><span class="stn">${esc(t.name)}</span>${x.note?`<em>${esc(x.note)}</em>`:''}</div></div>`).join('')}</div>`}
+addEventListener('keydown',e=>{if(e.key=='Escape'&&fm&&!document.querySelector('.ov')&&!(e.target.matches&&e.target.matches('input,textarea'))){fm=false;render()}});
 $('#ytx').onclick=ytClose;$('#ytg').onclick=()=>ytPlay($('#yti').value);$('#yti').onkeydown=e=>{if(e.key=='Enter')ytPlay(e.target.value)};
 render();pull();
 addEventListener('visibilitychange',()=>{if(!document.hidden)pull()});
