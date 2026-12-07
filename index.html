@@ -93,10 +93,10 @@ header{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:28px
 .si.done{opacity:.6}.si.done .stn{text-decoration:line-through}.si .ck{margin-top:2px}
 .sbd{flex:1;min-width:0;display:flex;flex-direction:column}.pl{font:9.5px var(--m);letter-spacing:.1em;text-transform:uppercase;color:var(--mu)}.stn{overflow-wrap:break-word}.stn small{font:10px var(--m);color:var(--mu)}.sbd em{color:var(--mu);font-size:14px;overflow-wrap:break-word}
 .mvb{position:absolute;top:4px;right:4px;border:0;background:var(--cd);border-radius:5px;opacity:0;padding:0 5px;color:var(--mu)}.si:hover .mvb,.mvb:focus-visible{opacity:1}@media(hover:none){.mvb{opacity:.7}}
-.mvp{position:absolute;left:0;top:calc(100% + 4px);z-index:6;width:200px;background:var(--cd);border:1px solid var(--ln);border-radius:10px;padding:12px;box-shadow:0 8px 24px rgba(60,50,30,.15)}.wc:nth-child(n+5) .mvp{left:auto;right:0}
+.mvp{position:absolute;left:0;top:calc(100% + 4px);z-index:6;width:236px;background:var(--cd);border:1px solid var(--ln);border-radius:10px;padding:12px;box-shadow:0 8px 24px rgba(60,50,30,.15)}.wc:nth-child(n+5) .mvp{left:auto;right:0}
 .mvr{display:flex;gap:3px;margin:8px 0 10px}.mvd{flex:1;padding:4px 0;border:1px solid var(--ln);border-radius:5px;background:var(--cd);font:9.5px var(--m)}.mvd:disabled{opacity:.4;cursor:default}
 .mvm{display:flex;gap:8px;align-items:center;margin-bottom:8px;font-size:14px}.mvm input{accent-color:var(--ac)}
-.wg{display:flex;gap:8px;overflow-x:auto;padding-bottom:210px;margin-bottom:-210px}@media(max-width:860px){.wc{min-width:110px}}
+.wg{display:flex;gap:8px;overflow-x:auto;padding-bottom:270px;margin-bottom:-270px}@media(max-width:860px){.wc{min-width:110px}}
 .wc{background:var(--cd);border:1px solid var(--ln);border-radius:10px;flex:1 1 auto}.wh{white-space:nowrap;width:100%;display:flex;justify-content:space-between;gap:4px;border:0;border-bottom:1px solid var(--ln);background:none;font:9.5px var(--m);letter-spacing:.04em;padding:8px;color:var(--mu);border-radius:10px 10px 0 0;text-align:left}
 .wb{padding:8px;text-align:center;min-height:60px}.wb .si{text-align:left;padding:6px;gap:6px}.wb .si .ck{width:16px;height:16px;font-size:10px}
 .pj{position:relative}.pgr{position:absolute;left:14px;top:18px;opacity:0;cursor:grab;color:var(--mu);user-select:none}.pj:hover .pgr{opacity:1}@media(hover:none){.pgr{opacity:.5}}
@@ -127,7 +127,7 @@ body.mpm{padding-bottom:72px}.nv{display:contents}
  .ck{width:24px;height:24px}.x{font-size:22px;padding:0 6px}.dtb{padding:5px 7px}.tgp,.pgr{display:none}
  .dsb{height:46px;font-size:10px;letter-spacing:.02em}.si{padding:10px}.mvb{padding:2px 8px}
  .ov{padding:12px}.dl.tk{width:100%;max-height:calc(100dvh - 24px)}.dsc{padding:20px 18px 6px}.tk .da{padding:12px 18px calc(14px + env(safe-area-inset-bottom))}
- .di,.ytf input{font-size:16px}.sbr{grid-template-columns:40px 1fr}.dr{grid-template-columns:1fr 1fr}
+ .di,.ytf input,.ytf textarea{font-size:16px}.sbr{grid-template-columns:40px 1fr}.dr{grid-template-columns:1fr 1fr}
  #yt{left:8px;right:8px;width:auto;bottom:max(8px,env(safe-area-inset-bottom))}#yt.min{width:auto}.ytgrip,#ytr{display:none}
  body.mpm{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
  .hm{justify-content:flex-start}.sg{grid-template-columns:1fr 1fr}.fv{padding-top:2vh}
@@ -135,14 +135,24 @@ body.mpm{padding-bottom:72px}.nv{display:contents}
 }
 .rl{position:sticky;left:0;background:var(--cd);z-index:1;padding-right:4px}
 @media(hover:none){.wb .mvb{display:none}.fc .si .sbd{padding-right:26px}}
+.fl{display:block;margin:14px 0 4px}.er{color:var(--ac);font-size:14px;min-height:20px;margin:10px 0 0}.ac .di{margin-bottom:0}.ac .da{margin-top:14px}.ac .da.col{flex-direction:column;align-items:stretch}
+.b.dg2{color:var(--ac);border-color:var(--ac)}.ac .seg{margin:0 0 4px}.ac .seg button{flex:1}.ac .lk{margin-top:12px;display:inline-block;text-transform:none;letter-spacing:0;font-size:13px}.ac p{margin-bottom:12px}
+.ytf textarea{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;resize:none}.ytf .pr{align-self:flex-end}
+.ytqh{display:flex;justify-content:space-between;align-items:center;margin-top:10px}.ytqh[hidden]{display:none}.ytqh .lk{font-size:11px;margin-left:12px}
+.ytq{max-height:128px;overflow-y:auto;margin-top:4px}.yqi{display:flex;align-items:center;gap:8px;padding:4px 6px;border-radius:8px;cursor:grab}.yqi:hover{background:color-mix(in srgb,var(--ink) 5%,transparent)}.yqi.on{background:color-mix(in srgb,var(--ac) 12%,transparent)}
+.yqi img{width:40px;height:30px;object-fit:cover;border-radius:4px;flex:none;background:#1d1b17}.yqp{width:40px;text-align:center;color:var(--mu);flex:none}
+.yqt{flex:1;min-width:0;border:0;background:none;text-align:left;font:13px/1.3 inherit;font-family:inherit;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer;padding:2px 0}.yqi.on .yqt{color:var(--ac)}
+#yt.min .ytqh,#yt.min .ytq{display:none}#yt:not(.min){max-height:calc(100dvh - 24px);overflow-y:auto}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div id="app"></div>
-<div id="yt" hidden><div class="ytb dg"><span class="ytgrip" aria-hidden="true" title="Drag to move">⠿</span><span class="ytt" id="ytt">Music</span><span class="yg"><button class="yb mo" id="ytpv" aria-label="Previous" title="Previous" hidden>«</button><button class="yb mo" id="ytpp" aria-label="Play or pause" title="Play / pause">▶</button><button class="yb mo" id="ytnx" aria-label="Next" title="Next" hidden>»</button><button class="yb" id="ytl" aria-pressed="false" aria-label="Repeat this video" title="Repeat this video">↻</button><button class="yb" id="ytn" aria-label="Minimize" title="Minimize">−</button><button class="yb" id="ytr" aria-label="Reset position" title="Reset position" hidden>⟲</button><button class="yb" id="ytx" aria-label="Stop and close music" title="Close">×</button></span></div>
+<div id="yt" hidden><div class="ytb dg"><span class="ytgrip" aria-hidden="true" title="Drag to move">⠿</span><span class="ytt" id="ytt">Music</span><span class="yg"><button class="yb mo" id="ytpv" aria-label="Previous" title="Previous" hidden>«</button><button class="yb mo" id="ytpp" aria-label="Play or pause" title="Play / pause">▶</button><button class="yb mo" id="ytnx" aria-label="Next" title="Next" hidden>»</button><button class="yb" id="ytl" aria-pressed="false" aria-label="Repeat this track" title="Repeat this track">↻</button><button class="yb" id="ytn" aria-label="Minimize" title="Minimize">−</button><button class="yb" id="ytr" aria-label="Reset position" title="Reset position" hidden>⟲</button><button class="yb" id="ytx" aria-label="Stop and close music" title="Close">×</button></span></div>
 <div class="ytv"><span>Paste a YouTube or YouTube Music link</span></div>
-<div class="ytf"><input id="yti" placeholder="youtube.com/watch?v=… or a playlist" aria-label="YouTube link" autocomplete="off"><button class="pr" id="ytg">Play</button></div><div class="ytm" id="ytm" aria-live="polite"></div></div>
+<div class="ytf"><textarea id="yti" rows="2" placeholder="Paste one or more YouTube links, one per line" aria-label="YouTube links" autocomplete="off" spellcheck="false"></textarea><button class="pr" id="ytg">Add</button></div>
+<div class="ytqh" id="ytqh" hidden><span class="lbl" id="ytqn">Queue</span><span><button class="lk" id="ytqp">Play</button><button class="lk" id="ytqc">Clear</button></span></div><div class="ytq" id="ytq"></div>
+<div class="ytm" id="ytm" aria-live="polite"></div></div></div>
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const pad=n=>String(n).padStart(2,'0'),iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -157,17 +167,17 @@ norm();
 const sortedSubs=t=>t.subs.map((x,i)=>[x,i]).sort((a,b)=>a[0].d-b[0].d||a[1]-b[1]).map(a=>a[0]);
 const tot=ts=>ts.reduce((a,t)=>t.subs.length?[a[0]+t.subs.filter(x=>x.done).length,a[1]+t.subs.length]:[a[0]+(t.done?1:0),a[1]+1],[0,0]);
 const gc=pc=>`color-mix(in srgb,var(--gr) ${pc}%,var(--am))`;
-const mvPop=(t,x)=>`<div class="mvp"><span class="lbl">Move to</span><div class="mvr">${DN.map((d,i)=>`<button class="mvd" data-a="mvto" data-t="${t.id}" data-s="${x.id}" data-d="${i}"${i==x.d?' disabled':''}>${d}</button>`).join('')}</div><label class="mvm"><input type="checkbox" data-a="mvmiss"${mvMiss?' checked':''}> Count ${DN[x.d]} as missed</label><button class="lk" data-a="mvx">Cancel</button></div>`;
+const mvPop=(t,x)=>`<div class="mvp"><span class="lbl">Move to · this week</span><div class="mvr">${DN.map((d,i)=>`<button class="mvd" data-a="mvto" data-t="${t.id}" data-s="${x.id}" data-d="${i}"${i==x.d?' disabled':''}>${d}</button>`).join('')}</div><span class="lbl">Next week</span><div class="mvr">${DN.map((d,i)=>`<button class="mvd" data-a="mvto" data-w="1" data-t="${t.id}" data-s="${x.id}" data-d="${i}">${d}</button>`).join('')}</div><label class="mvm"><input type="checkbox" data-a="mvmiss"${mvMiss?' checked':''}> Count ${DN[x.d]} as missed</label><button class="lk" data-a="mvx">Cancel</button></div>`;
 let cur=iso(mon(new Date())),pick=null,addP=false,popO=false,foc=null,fcs=matchMedia('(max-width:700px)').matches?(new Date().getDay()+6)%7:null,mvS=null,mvMiss=false,dragP=null,dragT=null,mOn=false,fm=false;
 const store=()=>{try{localStorage.setItem(SK,JSON.stringify(D))}catch{}};
 const save=()=>{D.at=Date.now();store();push();render()};
-let PC=localStorage.getItem('myplanner.pc')||'',sy=PC?'sync':'off',tm;
-const SYT={off:'Sync off',sync:'Syncing…',ok:'Synced',bad:'Invalid code (6 digits)',off2:'Offline, will retry'};
+let US=localStorage.getItem('myplanner.user')||'',PC=localStorage.getItem('myplanner.pc')||'',sy=US&&PC?'sync':'off',tm;
+const SYT={off:'Sync off',sync:'Syncing…',ok:'Synced',bad:'Sign in again',off2:'Offline, will retry'};
 const lab=()=>{const e=$('.sy');if(e){e.textContent=SYT[sy];e.className='lbl sy '+sy}};
-const api=(m,b)=>fetch('/api/data',{method:m,headers:{'x-passcode':encodeURIComponent(PC),'content-type':'application/json'},body:b&&JSON.stringify(b)});
-function push(){if(!PC)return;sy='sync';lab();clearTimeout(tm);tm=setTimeout(async()=>{try{const r=await api('PUT',D);if(r.status==401)sy='bad';else if(r.ok)sy='ok';else throw 0}catch{sy='off2'}lab()},700)}
-async function pull(){if(!PC)return;sy='sync';lab();
- try{const r=await api('GET');if(r.status==401)sy='bad';else if(!r.ok)throw 0;else{
+const api=(m,b,q)=>fetch('/api/data'+(q||''),{method:m,headers:{'x-user':encodeURIComponent(US),'x-pin':encodeURIComponent(PC),'content-type':'application/json'},body:b&&JSON.stringify(b)});
+function push(){if(!(US&&PC))return;sy='sync';lab();clearTimeout(tm);tm=setTimeout(async()=>{try{const r=await api('PUT',D);if([401,404,429].includes(r.status))sy='bad';else if(r.ok)sy='ok';else throw 0}catch{sy='off2'}lab()},700)}
+async function pull(){if(!(US&&PC))return;sy='sync';lab();
+ try{const r=await api('GET');if([401,404,429].includes(r.status))sy='bad';else if(!r.ok)throw 0;else{
   const R=await r.json(),rt=R&&R.weeks?R.at||0:-1,lt=D.at||0;
   if(rt>lt){D={...R,theme:D.theme,mode:D.mode};norm();store();sy='ok';render();return}
   if(rt<lt||rt<0)await api('PUT',D);sy='ok'}}catch{sy='off2'}lab()}
@@ -268,6 +278,50 @@ function dlg({title,text,input,num,value,ok='OK',cancel='Cancel'}){
   const kd=e=>{if(e.key=='Escape'){e.preventDefault();done(null)}else if(e.key=='Enter'&&e.target.dataset.x!='0'){e.preventDefault();done(val())}};
   o.onclick=e=>{const x=e.target.dataset.x;if(x=='1')done(val());else if(x=='0'||e.target==o)done(null)};
   addEventListener('keydown',kd,true);document.body.append(o);(i||o.querySelector('.pr')).focus();if(i)i.select()})}
+const hasData=d=>Object.values(d.weeks).some(w=>w.projects.length);
+function acct(){
+ const o=document.createElement('div'),v={u:'',p:'',q:'',o:''};let mode=US?'me':'in',err='',old=false,busy=false;o.className='ov';
+ const done=()=>{o.remove();removeEventListener('keydown',kd,true)},out=()=>{US=PC='';localStorage.removeItem('myplanner.user');localStorage.removeItem('myplanner.pc');sy='off';render()};
+ const kd=e=>{if(document.querySelectorAll('.ov').length>1)return;if(e.key=='Escape'){e.preventDefault();done()}else if(e.key=='Enter'&&e.target.tagName=='INPUT'){e.preventDefault();go()}};
+ const fld=(k,lab,ph,t)=>`<label class="lbl fl" for="f_${k}">${lab}</label><input class="di" id="f_${k}" data-k="${k}" placeholder="${ph}" value="${esc(v[k])}" autocomplete="off" spellcheck="false" ${t=='pin'?'type="password" inputmode="numeric" maxlength="6"':t=='num'?'inputmode="numeric" maxlength="6"':'autocapitalize="none"'}>`;
+ const draw=()=>{o.innerHTML=`<div class="dl ac card" role="dialog" aria-modal="true"><h3>${mode=='me'?'Signed in as '+esc(US):mode=='pin'?'Change PIN':'Sync across devices'}</h3>`+(mode=='me'
+  ?`<p>Your plan is saved to your account and stays in sync on every device where you sign in.</p><div class="da col"><button class="b" data-x="chpin">Change PIN</button><button class="b" data-x="out">Sign out on this device</button><button class="b dg2" data-x="del">Delete account and data</button></div><div class="da"><button class="pr" data-x="close">Done</button></div>`
+  :`${mode=='pin'?'':`<div class="seg"><button class="${mode=='in'?'on':''}" data-x="in">Sign in</button><button class="${mode=='new'?'on':''}" data-x="new">Create account</button></div>${fld('u','Username','e.g. hai')}`}${fld('p',mode=='pin'?'New PIN':'PIN','6 digits','pin')}${mode=='in'?'':fld('q','Repeat PIN','6 digits','pin')}${mode=='new'?(old?fld('o','Old sync code (its data moves here, then it is deleted)','6 digits','num'):'<button class="lk" data-x="old">Have an old sync code?</button>'):''}<p class="er" id="er">${esc(err)}</p><div class="da"><button class="b" data-x="close">Cancel</button><button class="pr" data-x="go">${mode=='in'?'Sign in':mode=='pin'?'Save PIN':'Create account'}</button></div>`)+'</div>';
+  o.querySelector('input')?.focus()};
+ const set=m=>{err=m;const e=o.querySelector('#er');if(e)e.textContent=m};
+ async function go(){
+  if(busy||mode=='me')return;const u=v.u.trim(),p=v.p,keep=[US,PC];
+  if(mode!='pin'&&!/^[a-z0-9_]{3,20}$/.test(u))return set('Username: 3 to 20 letters, numbers or _.');
+  if(!/^\d{6}$/.test(p))return set('PIN must be exactly 6 digits.');
+  if(mode!='in'&&p!==v.q)return set('The two PINs don’t match.');
+  if(mode=='new'&&old&&v.o&&!/^\d{6}$/.test(v.o))return set('The old sync code has 6 digits.');
+  busy=true;set('Working…');
+  try{
+   if(mode=='pin'){const r=await api('POST',{pin:p},'?act=pin');if(!r.ok)throw 0;PC=p;localStorage.setItem('myplanner.pc',p);busy=false;done();pull();return}
+   US=u;PC=p;
+   if(mode=='new'){const r=await api('POST',{data:D,old:old?v.o:''},'?act=register');
+    if(r.status==409){[US,PC]=keep;busy=false;return set('That username is taken.')}
+    if(!r.ok)throw 0;const j=await r.json();
+    if(j.data&&j.data.weeks&&(j.data.at||0)>(D.at||0)){D={...j.data,theme:D.theme,mode:D.mode};norm();store()}}
+   else{const r=await api('GET');
+    if(r.status==404){[US,PC]=keep;busy=false;return set('No account with that username. Try Create account.')}
+    if(r.status==401){[US,PC]=keep;busy=false;return set('Wrong PIN.')}
+    if(r.status==429){[US,PC]=keep;busy=false;return set('Too many wrong tries. Try again in 15 minutes.')}
+    if(!r.ok)throw 0;const R=await r.json();
+    if(R&&R.weeks){if(hasData(D)&&!await dlg({title:'Replace this device’s plan?',text:'This device already has a plan. Signing in replaces it with the plan saved in your account.',ok:'Replace'})){[US,PC]=keep;busy=false;return set('')}
+     D={...R,theme:D.theme,mode:D.mode};norm();store()}}
+   localStorage.setItem('myplanner.user',US);localStorage.setItem('myplanner.pc',PC);sy='sync';busy=false;done();render();pull()
+  }catch{[US,PC]=keep;busy=false;set('Could not reach the server. Check your connection.')}}
+ o.oninput=e=>{const k=e.target.dataset.k;if(!k)return;e.target.value=v[k]=k=='u'?e.target.value.toLowerCase().replace(/[^a-z0-9_]/g,''):e.target.value.replace(/\D/g,'')};
+ o.onclick=async e=>{if(e.target==o)return done();const b=e.target.closest('[data-x]');if(!b)return;const x=b.dataset.x;
+  if(x=='close')return done();
+  if(x=='in'||x=='new'){mode=x;err='';draw()}
+  else if(x=='old'){old=true;draw()}
+  else if(x=='chpin'){mode='pin';err='';v.p=v.q='';draw()}
+  else if(x=='out'){out();done()}
+  else if(x=='del'){if(await dlg({title:'Delete account?',text:'Your plan is deleted from the server and this device signs out. The plan on this device stays.',ok:'Delete'})){try{await api('DELETE')}catch{}out();done()}}
+  else if(x=='go')go()};
+ addEventListener('keydown',kd,true);document.body.append(o);draw()}
 function render(){
  D.theme=D.theme||'auto';
  document.documentElement.toggleAttribute('data-dark',D.theme=='dark'||(D.theme=='auto'&&matchMedia('(prefers-color-scheme: dark)').matches));
@@ -295,7 +349,11 @@ document.addEventListener('click',async e=>{
  else if(a=='mv'){mvS=mvS==s.s?null:s.s;mvMiss=false}
  else if(a=='mvmiss')mvMiss=!mvMiss;
  else if(a=='mvx')mvS=null;
- else if(a=='mvto'){const x=t.subs.find(y=>y.id==s.s);if(mvMiss)(w.miss=w.miss||[]).push(x.d);x.d=+s.d;mvS=null}
+ else if(a=='mvto'){const x=t.subs.find(y=>y.id==s.s);if(!x)return;if(mvMiss)(w.miss=w.miss||[]).push(x.d);
+  if(s.w=='1'){const nw=W(iso(add(dt(cur),7)));let np=nw.projects.find(q=>q.name==tp.name);if(!np)nw.projects.push(np={id:uid(),name:tp.name,tasks:[]});
+   let nt=np.tasks.find(q=>q.name==t.name);if(!nt)np.tasks.push(nt=mk({name:t.name,dl:t.dl,tm:t.tm,desc:t.desc}));
+   nt.subs.push({id:uid(),d:+s.d,note:x.note,done:false});t.subs=t.subs.filter(y=>y!==x);if(!t.subs.length)tp.tasks=tp.tasks.filter(y=>y!==t)}
+  else x.d=+s.d;mvS=null}
  else if(a=='delT')tp.tasks=tp.tasks.filter(x=>x!==t);
  else if(a=='tog'){const d=!isDone(t);t.subs.length?t.subs.forEach(x=>x.done=d):t.done=d}
  else if(a=='slot'){const x=t.subs.find(y=>y.id==s.s);x.done=!x.done}
@@ -314,9 +372,7 @@ document.addEventListener('click',async e=>{
    for(const q of d.plan){let p=w.projects.find(x=>x.name==q.name);if(!p)w.projects.push(p={id:uid(),name:q.name,tasks:[]});
     for(const x of q.tasks)p.tasks.push(mk(x))}save()}
   catch{if(s2)dlg({title:'Not a copied plan',text:'Use Copy plan first, then paste it here.',cancel:'',ok:'OK'})}return}
- else if(a=='sync'){const v=await dlg({title:PC?'Your sync code':'Sync across devices',text:PC?'Leave empty to turn sync off on this device.':'Choose your own 6-digit sync code. Use the same code on each of your devices. Anyone who knows it can see your data.',input:1,num:1,value:PC,ok:'Save'});if(v===null)return;
-  if(v.trim()&&!/^\d{6}$/.test(v.trim())){dlg({title:'Code must be 6 digits',text:'Use numbers only, for example 482913.',cancel:'',ok:'OK'});return}
-  PC=v.trim();PC?localStorage.setItem('myplanner.pc',PC):localStorage.removeItem('myplanner.pc');sy=PC?'sync':'off';render();pull();return}
+ else if(a=='sync'){acct();return}
  else return;
  ['gear','prev','next','now','addP','pick','done','cyc','theme','mode','foc','all','mv','mvmiss','mvx','music','focus'].includes(a)?(store(),render()):save()});
 document.addEventListener('keydown',e=>{
@@ -349,18 +405,40 @@ function ytParse(u){try{const x=new URL(String(u).trim()),h=x.hostname.replace(/
  return v||l?{v:v||null,l}:null}catch{return null}}
 const ytMsg=t=>{$('#ytm').textContent=t;if(t)$('#ytt').textContent=t};
 function ytLoad(){return new Promise(r=>{if(window.YT&&YT.Player)return r(true);const sc=document.createElement('script');sc.src='https://www.youtube.com/iframe_api';sc.onerror=()=>r(false);window.onYouTubeIframeAPIReady=()=>r(true);document.head.append(sc)})}
-async function ytPlay(raw){
- const m=ytParse(raw);if(!m)return ytMsg('That doesn’t look like a YouTube link.');
- const list=m.l&&!m.l.startsWith('RD')?m.l:null;if(!list&&!m.v)return ytMsg('That mix can’t be embedded. Open one song from it and paste that link.');
- try{localStorage.setItem('myplanner.music',String(raw).trim())}catch{}
- ytMsg('Loading…');if(!await ytLoad())return ytMsg('Could not reach YouTube.');
+let Q=[];try{Q=JSON.parse(localStorage.getItem('myplanner.queue'))}catch{}if(!Array.isArray(Q))Q=[];
+let qid=null,ytErr=0,qd=null;
+const qSave=()=>{try{localStorage.setItem('myplanner.queue',JSON.stringify(Q))}catch{}},qIdx=()=>Q.findIndex(x=>x.id==qid);
+function qParse(t){return String(t).split(/[\s,]+/).filter(Boolean).map(u=>{const m=ytParse(u);if(!m)return null;
+ if(m.v&&/^[\w-]{6,20}$/.test(m.v))return{id:uid(),v:m.v,t:''};
+ if(!m.v&&m.l&&!m.l.startsWith('RD')&&/^[\w-]{10,64}$/.test(m.l))return{id:uid(),l:m.l,t:''};return null}).filter(Boolean)}
+function qDraw(){const el=$('#ytq');$('#ytqn').textContent='Queue · '+Q.length;$('#ytqh').hidden=!Q.length;
+ el.innerHTML=Q.map(x=>`<div class="yqi${x.id==qid?' on':''}" draggable="true" data-id="${x.id}">${x.v?`<img src="https://i.ytimg.com/vi/${esc(x.v)}/default.jpg" alt="">`:'<span class="yqp">≡</span>'}<button class="yqt" data-q="play" data-id="${x.id}" title="${esc(x.t||x.v||x.l)}">${esc(x.t||(x.v?'youtu.be/'+x.v:'Playlist '+x.l))}</button><button class="yb" data-q="del" data-id="${x.id}" aria-label="Remove from queue">×</button></div>`).join('');
+ if(typeof ytUi=='function')ytUi()}
+function ytStop(){if(ytP){try{ytP.destroy()}catch{}ytP=null}$('.ytv').innerHTML=YT0;ytPl=false;ytIcon();$('#ytt').textContent='Music';ytMsg('');qid=null;qDraw()}
+async function qPlay(id){
+ const it=Q.find(x=>x.id==id);if(!it)return;qid=id;qDraw();ytMsg('Loading…');
+ if(!await ytLoad())return ytMsg('Could not reach YouTube.');
  if(!ytP){$('.ytv').innerHTML='<div id="ytp"></div>';
   await new Promise(res=>{ytP=new YT.Player('ytp',{width:'100%',height:'200',playerVars:{playsinline:1,rel:0},events:{onReady:res,
-   onError:()=>ytMsg('YouTube won’t play this one here. Try another link.'),
-   onStateChange:e=>{ytPl=e.data==1;ytIcon();if(e.data==1){$('#ytt').textContent=ytP.getVideoData().title||'Music';$('#ytm').textContent=''}if(e.data==0&&ytLoop){ytList?ytP.playVideoAt(ytP.getPlaylistIndex()):(ytP.seekTo(0),ytP.playVideo())}}}})})}
- ytList=!!list;ytUi();list?ytP.loadPlaylist({list,listType:'playlist'}):ytP.loadVideoById(m.v)}
-function ytOpen(){$('#yt').hidden=false;mOn=true;if(!ytP&&ytMin)ytMin=false;ytUi();try{$('#yti').value=localStorage.getItem('myplanner.music')||''}catch{}if(!ytMin)$('#yti').focus()}
-function ytClose(){if(ytP){try{ytP.destroy()}catch{}ytP=null}$('.ytv').innerHTML=YT0;ytMsg('');ytPl=false;ytIcon();$('#ytt').textContent='Music';$('#yt').hidden=true;mOn=false;ytBody();ytPlace();render()}
+   onError:()=>{ytMsg('YouTube won’t play this one here.');ytErr++;if(Q.length>1&&ytErr<Q.length)setTimeout(()=>{if(ytP)qNext()},1500)},
+   onStateChange:e=>{ytPl=e.data==1;ytIcon();
+    if(e.data==1){ytErr=0;const T=ytP.getVideoData().title||'',c=Q.find(x=>x.id==qid);$('#ytt').textContent=T||'Music';$('#ytm').textContent='';if(c&&T&&c.v&&c.t!==T){c.t=T;qSave();qDraw()}}
+    if(e.data==0)ytEnded()}}})})}
+ ytList=!it.v;ytUi();it.v?ytP.loadVideoById(it.v):ytP.loadPlaylist({list:it.l,listType:'playlist'})}
+function ytEnded(){
+ if(ytLoop){ytList?ytP.playVideoAt(ytP.getPlaylistIndex()):(ytP.seekTo(0),ytP.playVideo());return}
+ if(ytList){try{if(ytP.getPlaylistIndex()<ytP.getPlaylist().length-1)return}catch{}}
+ Q.length>1?qNext():(ytList?ytP.playVideoAt(0):(ytP.seekTo(0),ytP.playVideo()))}
+function qNext(){if(Q.length)qPlay(Q[(qIdx()+1)%Q.length].id)}
+function qPrev(){if(Q.length)qPlay(Q[(Math.max(qIdx(),0)-1+Q.length)%Q.length].id)}
+function qDel(id){const i=Q.findIndex(x=>x.id==id),was=id==qid;Q.splice(i,1);qSave();if(was){Q.length?qPlay(Q[Math.min(i,Q.length-1)].id):ytStop()}else qDraw()}
+function qAdd(text){
+ const items=qParse(text);if(!items.length)return ytMsg('No YouTube links found.');
+ const start=qid==null||!ytP;Q.push(...items);qSave();$('#yti').value='';$('#ytm').textContent=items.length>1?items.length+' tracks added':'';qDraw();
+ items.filter(x=>x.v).forEach(x=>fetch('https://www.youtube.com/oembed?url='+encodeURIComponent('https://www.youtube.com/watch?v='+x.v)+'&format=json').then(r=>r.json()).then(j=>{if(j&&j.title){x.t=j.title;qSave();qDraw()}}).catch(()=>{}));
+ if(start)qPlay(items[0].id)}
+function ytOpen(){$('#yt').hidden=false;mOn=true;if(!ytP&&ytMin)ytMin=false;ytUi();if(Q.length&&!ytP)$('#ytm').textContent='Tap a track, or press Play.';if(!ytMin)$('#yti').focus()}
+function ytClose(){if(ytP){try{ytP.destroy()}catch{}ytP=null}$('.ytv').innerHTML=YT0;ytMsg('');ytPl=false;ytIcon();$('#ytt').textContent='Music';qid=null;qDraw();$('#yt').hidden=true;mOn=false;ytBody();ytPlace();render()}
 let ytLoop=localStorage.getItem('myplanner.loop')=='1',ytMin=localStorage.getItem('myplanner.ytmin')=='1';
 const ytBody=()=>document.body.classList.toggle('mpm',!$('#yt').hidden&&ytMin),mob=()=>matchMedia('(max-width:700px)').matches;
 let ytPos=null;try{ytPos=JSON.parse(localStorage.getItem('myplanner.ytpos'))}catch{}
@@ -370,18 +448,18 @@ function ytPlace(){const d=$('#yt');
  else{const r=d.getBoundingClientRect(),x=Math.round(Math.min(Math.max(0,ytPos.x),Math.max(0,innerWidth-r.width))),y=Math.round(Math.min(Math.max(0,ytPos.y),Math.max(0,innerHeight-r.height)));ytPos={x,y};d.style.left=x+'px';d.style.top=y+'px';d.style.right=d.style.bottom='auto'}
  $('#ytr').hidden=!ytPos||mob()}
 const ytUi=()=>{const d=$('#yt'),n=$('#ytn');d.classList.toggle('min',ytMin);n.textContent=ytMin?'+':'−';n.title=ytMin?'Expand':'Minimize';n.setAttribute('aria-label',n.title);
- $('#ytl').classList.toggle('on',ytLoop);$('#ytl').setAttribute('aria-pressed',ytLoop);$('#ytpv').hidden=$('#ytnx').hidden=!ytList;ytIcon();ytBody();ytPlace()};
+ $('#ytl').classList.toggle('on',ytLoop);$('#ytl').setAttribute('aria-pressed',ytLoop);$('#ytpv').hidden=$('#ytnx').hidden=!(Q.length>1);ytIcon();ytBody();ytPlace()};
 $('#ytn').onclick=()=>{ytMin=!ytMin;try{localStorage.setItem('myplanner.ytmin',ytMin?'1':'')}catch{}ytUi()};
 $('#ytl').onclick=()=>{ytLoop=!ytLoop;try{localStorage.setItem('myplanner.loop',ytLoop?'1':'')}catch{}ytUi()};
 $('#ytpp').onclick=()=>{if(ytP)ytP.getPlayerState()==1?ytP.pauseVideo():ytP.playVideo()};
-$('#ytpv').onclick=()=>ytP&&ytP.previousVideo();$('#ytnx').onclick=()=>ytP&&ytP.nextVideo();
+$('#ytpv').onclick=qPrev;$('#ytnx').onclick=qNext;
 $('#ytr').onclick=()=>{ytPos=null;try{localStorage.removeItem('myplanner.ytpos')}catch{}ytPlace()};
 addEventListener('resize',ytPlace);
 $('#yt').addEventListener('pointerdown',e=>{const h=e.target.closest('.dg');if(!h||e.target.closest('button,input')||mob()||e.button>0)return;
  const r=$('#yt').getBoundingClientRect(),ox=e.clientX-r.left,oy=e.clientY-r.top;h.setPointerCapture(e.pointerId);e.preventDefault();
  const mv=ev=>{ytPos={x:ev.clientX-ox,y:ev.clientY-oy};ytPlace()},up=()=>{h.removeEventListener('pointermove',mv);h.removeEventListener('pointerup',up);h.removeEventListener('pointercancel',up);try{localStorage.setItem('myplanner.ytpos',JSON.stringify(ytPos))}catch{}};
  h.addEventListener('pointermove',mv);h.addEventListener('pointerup',up);h.addEventListener('pointercancel',up)});
-ytUi();
+ytUi();qDraw();
 function focusV(){
  const w=W(),i=(new Date().getDay()+6)%7,it=w.projects.flatMap(p=>p.tasks.flatMap(t=>sortedSubs(t).filter(x=>x.d==i).map(x=>({p,t,x})))),
  dn=it.filter(y=>y.x.done).length,pc=it.length?Math.round(dn*100/it.length):0;
@@ -389,7 +467,13 @@ function focusV(){
  <div class="fv"><span class="lbl">Today · ${fd(new Date(),{weekday:'long',month:'short',day:'numeric'})}</span><h2 class="g">${!it.length?'Nothing planned for today.':dn==it.length?'All done for today.':`${dn} of ${it.length} done`}</h2><div class="bar0"><i style="width:${pc}%;background:${gc(pc)}"></i></div>
  ${it.map(({p,t,x})=>`<div class="si${x.done?' done':''}"><button class="ck${x.done?' on':''}" data-a="slot" data-t="${t.id}" data-s="${x.id}" aria-label="Toggle done">${x.done?'✓':''}</button><div class="sbd"><span class="pl">${esc(p.name)}</span><span class="stn">${esc(t.name)}</span>${x.note?`<em>${esc(x.note)}</em>`:''}</div></div>`).join('')}</div>`}
 addEventListener('keydown',e=>{if(e.key=='Escape'&&fm&&!document.querySelector('.ov')&&!(e.target.matches&&e.target.matches('input,textarea'))){fm=false;render()}});
-$('#ytx').onclick=ytClose;$('#ytg').onclick=()=>ytPlay($('#yti').value);$('#yti').onkeydown=e=>{if(e.key=='Enter')ytPlay(e.target.value)};
+$('#ytx').onclick=ytClose;$('#ytg').onclick=()=>qAdd($('#yti').value);$('#yti').onkeydown=e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();qAdd(e.target.value)}};
+$('#ytqp').onclick=()=>Q.length&&qPlay(Q[0].id);$('#ytqc').onclick=()=>{Q=[];qSave();ytStop()};
+$('#ytq').onclick=e=>{const b=e.target.closest('[data-q]');if(!b)return;b.dataset.q=='play'?qPlay(b.dataset.id):qDel(b.dataset.id)};
+$('#ytq').addEventListener('dragstart',e=>{const r=e.target.closest('.yqi');if(r){qd=r.dataset.id;e.dataTransfer.setData('text/plain','track')}});
+$('#ytq').addEventListener('dragover',e=>{if(qd)e.preventDefault()});
+$('#ytq').addEventListener('drop',e=>{const r=e.target.closest('.yqi');if(!qd||!r)return;e.preventDefault();const a=Q.findIndex(x=>x.id==qd),b=Q.findIndex(x=>x.id==r.dataset.id);qd=null;if(a<0||b<0||a==b)return;Q.splice(b,0,Q.splice(a,1)[0]);qSave();qDraw()});
+$('#ytq').addEventListener('dragend',()=>{qd=null});
 render();pull();
 addEventListener('visibilitychange',()=>{if(!document.hidden)pull()});
 </script>
