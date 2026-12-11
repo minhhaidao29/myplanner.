@@ -134,7 +134,7 @@ body.mpm{padding-bottom:72px}.nv{display:contents}
  .cols>section:nth-child(2){order:-1}
 }
 .rl{position:sticky;left:0;background:var(--cd);z-index:1;padding-right:4px}
-@media(hover:none){.wb .mvb{display:none}.fc .si .sbd{padding-right:26px}}
+@media(hover:none){.wb .mvb{display:none}.fc .si .sbd{padding-right:58px}}
 .fl{display:block;margin:14px 0 4px}.er{color:var(--ac);font-size:14px;min-height:20px;margin:10px 0 0}.ac .di{margin-bottom:0}.ac .da{margin-top:14px}.ac .da.col{flex-direction:column;align-items:stretch}
 .b.dg2{color:var(--ac);border-color:var(--ac)}.ac .seg{margin:0 0 4px}.ac .seg button{flex:1}.ac .lk{margin-top:12px;display:inline-block;text-transform:none;letter-spacing:0;font-size:13px}.ac p{margin-bottom:12px}
 .ytf textarea{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;resize:none}.ytf .pr{align-self:flex-end}
@@ -143,6 +143,8 @@ body.mpm{padding-bottom:72px}.nv{display:contents}
 .yqi img{width:40px;height:30px;object-fit:cover;border-radius:4px;flex:none;background:#1d1b17}.yqp{width:40px;text-align:center;color:var(--mu);flex:none}
 .yqt{flex:1;min-width:0;border:0;background:none;text-align:left;font:13px/1.3 inherit;font-family:inherit;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer;padding:2px 0}.yqi.on .yqt{color:var(--ac)}
 #yt.min .ytqh,#yt.min .ytq{display:none}#yt:not(.min){max-height:calc(100dvh - 24px);overflow-y:auto}
+.sbi .x{opacity:1;font-size:18px;padding:2px 8px;border-radius:6px}.sbi .x:hover{background:color-mix(in srgb,var(--ac) 12%,transparent);color:var(--ac)}
+.dlb{right:32px;font-size:15px;line-height:1.2}.dlb:hover{color:var(--ac)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -201,7 +203,7 @@ function right(w){
  if(T.some(t=>t.subs.length)){
   const day=i=>all.flatMap(({p,t})=>sortedSubs(t).filter(x=>x.d==i).map(x=>({p,t,x}))),
   stat=it=>{const d=it.filter(y=>y.x.done).length;return it.length?`${d}/${it.length} · ${Math.round(d*100/it.length)}%`:''},
-  card=({p,t,x})=>{const L=sortedSubs(t);return `<div class="si${x.done?' done':''}"><button class="ck${x.done?' on':''}" data-a="slot" data-t="${t.id}" data-s="${x.id}" aria-label="Toggle done">${x.done?'✓':''}</button><div class="sbd"><span class="pl">${esc(p.name)}</span><span class="stn"><span data-tn="${t.id}">${esc(t.name)}</span>${L.length>1?` <small>${L.indexOf(x)+1}/${L.length}</small>`:''}</span>${x.note?`<em>${esc(x.note)}</em>`:''}</div><button class="mvb" data-a="mv" data-s="${x.id}" aria-label="Move to another day">↷</button>${mvS==x.id?mvPop(t,x):''}</div>`};
+  card=({p,t,x})=>{const L=sortedSubs(t);return `<div class="si${x.done?' done':''}"><button class="ck${x.done?' on':''}" data-a="slot" data-t="${t.id}" data-s="${x.id}" aria-label="Toggle done">${x.done?'✓':''}</button><div class="sbd"><span class="pl">${esc(p.name)}</span><span class="stn"><span data-tn="${t.id}">${esc(t.name)}</span>${L.length>1?` <small>${L.indexOf(x)+1}/${L.length}</small>`:''}</span>${x.note?`<em>${esc(x.note)}</em>`:''}</div><button class="mvb dlb" data-a="delS" data-t="${t.id}" data-s="${x.id}" aria-label="Delete subtask" title="Delete subtask">×</button><button class="mvb" data-a="mv" data-s="${x.id}" aria-label="Move to another day" title="Move">↷</button>${mvS==x.id?mvPop(t,x):''}</div>`};
   if(fcs!=null){const it=day(fcs);
    return `<p class="sb4">Focusing <b>${DN[fcs]}</b> · <button class="lk" data-a="all">show all days</button></p><div class="ds">${DN.map((d,i)=>{const z=day(i);return `<button class="dsb${fcs==i?' on':''}" data-a="foc" data-d="${i}">${d.toUpperCase()}<span>${!z.length?'':z.every(y=>y.x.done)?'●':'○'}</span></button>`}).join('')}</div><div class="fc"><div class="fh"><span>${DN[fcs].toUpperCase()}</span><span>${stat(it)}</span></div>${it.length?it.map(card).join(''):'<p class="dim" style="margin:12px">Nothing planned</p>'}</div>`}
   return `<p class="sb4">Click any day to focus it</p><div class="wg">${DN.map((d,i)=>{const it=day(i);return `<div class="wc"><button class="wh" data-a="foc" data-d="${i}"><span>${d.toUpperCase()}</span><span>${stat(it)}</span></button><div class="wb">${it.length?it.map(card).join(''):'<span class="dim">–</span>'}</div></div>`}).join('')}</div>`}
@@ -342,6 +344,7 @@ document.addEventListener('click',async e=>{
  else if(a=='renP'){const v=await dlg({title:'Rename project',input:1,value:pj.name,ok:'Rename'});if(!v||!v.trim())return;pj.name=v.trim()}
  else if(a=='delP'){if(await dlg({title:'Delete project?',text:'Its tasks will be deleted too.',ok:'Delete'}))w.projects=w.projects.filter(x=>x!==pj)}
  else if(a=='edit'){if(!await taskDlg(t,tp))return}
+ else if(a=='delS'){t.subs=t.subs.filter(y=>y.id!=s.s);if(mvS==s.s)mvS=null}
  else if(a=='foc')fcs=+s.d;
  else if(a=='all')fcs=null;
  else if(a=='music'){mOn?ytClose():ytOpen()}
