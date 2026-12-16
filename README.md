@@ -6,7 +6,7 @@
 
 **myplanner** is a minimalist, local-first weekly planner web application built without third-party frontend frameworks. Designed around task-and-day allocation rather than rigid hourly timeblocks, it helps break large projects into actionable daily subtasks while providing cross-device cloud sync and long-term consistency analytics.
 
-**[Launch Live Web App](YOUR_VERCEL_APP_URL_HERE)** *(Works immediately offline via LocalStorage; optional account creation enables cloud sync)*
+**[Launch Live Web App](https://myplanner-minhhaidao.vercel.app/)** *(Works immediately offline via LocalStorage; optional account creation enables cloud sync)*
 
 ---
 
